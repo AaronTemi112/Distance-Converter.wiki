@@ -11,9 +11,16 @@
 ![image](https://user-images.githubusercontent.com/114832186/225884431-2d109e62-e1f4-4ddf-b52e-c2d38023ae2c.png)
 
 ## After all the grades have been displayed, you have 4 other options to choose from.
-### First will be the display of grades for each student:
+### Display of grades for each student:
 
 ![image](https://user-images.githubusercontent.com/114832186/225885146-a6a3bed9-c40a-42e3-a14a-e20d94e63da9.png)
+
+### (You can alternate between the grades and marks by typing 3 and 2 on the keyboard)
+
+
+## Calculating the mean number of marks
+
+
 
 
 
