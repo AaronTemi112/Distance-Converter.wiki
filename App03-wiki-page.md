@@ -18,7 +18,9 @@
 ### (You can alternate between the grades and marks by typing 3 and 2 on the keyboard)
 
 
-## Calculating the mean number of marks
+## Calculating the mean number of marks:
+![image](https://user-images.githubusercontent.com/114832186/225896232-d5e82420-7152-4892-bacd-3bc525551222.png)
+
 
 
 
