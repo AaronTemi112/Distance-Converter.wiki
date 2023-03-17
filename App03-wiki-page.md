@@ -33,10 +33,10 @@
 ### Alfie's expected grade = A
 ### Thomas's expected grade = D
 ### Bobby's expected grade = B
-Temi's expected grade = A
-Raheem's expected grade = A
-Romeo's expected grade = B
-Darius's expected grade = C
+### Temi's expected grade = A
+### Raheem's expected grade = A
+### Romeo's expected grade = B
+### Darius's expected grade = C
 
 
 
