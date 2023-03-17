@@ -26,7 +26,19 @@
 ![image](https://user-images.githubusercontent.com/114832186/225898622-b449df6d-6d98-4d7d-b9a5-1416f694a77e.png)
 
 
-![image](https://user-images.githubusercontent.com/114832186/225899508-416c7a8d-1e0f-44a8-b0ab-32f1ef344426.png)
+![image](https://user-images.githubusercontent.com/114832186/225899508-416c7a8d-1e0f-44a8-b0ab-32f1ef344426.png) 
+### Susan's expected grade = C
+### Sade's expected grade = B
+### Terrance's expected grade = D
+### Alfie's expected grade = A
+### Thomas's expected grade = D
+### Bobby's expected grade = B
+Temi's expected grade = A
+Raheem's expected grade = A
+Romeo's expected grade = B
+Darius's expected grade = C
+
+
 
 
 
