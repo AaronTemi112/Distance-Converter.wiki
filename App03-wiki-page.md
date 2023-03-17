@@ -7,5 +7,10 @@
 ## Front page for App03/Student Grades app:
 ![image](https://user-images.githubusercontent.com/114832186/225882795-79f3c580-0c33-4dd2-a6a1-372d2a4703c7.png)
 
+## Adding grades for 10 students:
+![image](https://user-images.githubusercontent.com/114832186/225884431-2d109e62-e1f4-4ddf-b52e-c2d38023ae2c.png)
+
+
+
 
 
