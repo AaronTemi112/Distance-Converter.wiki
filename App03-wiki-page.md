@@ -49,7 +49,8 @@
 ### 1. There could have been more references to the university grading system. This could have been added below the student grades display, or as another option.
 ### 2. I could have added the certification classes next to the results. This would have made the info more insightful. I could have also made a class for calculating the percentage of students who received a specific mark for extra info. 
 ### 3. I could have also added a new header for each list. This could have made the different sections more distinguished from each other, rather than all of the sections having the same heading.
-### 4. The app  
+### 4. The app could have had a "highest mark", "lowest mark" , and an ascending order feature, which might have made it easier to get the highest and lowest marks in the array list.
+ 
 
 
 
