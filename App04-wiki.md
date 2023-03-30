@@ -2,9 +2,24 @@
 
 ### This is the wiki for the social network application.
 
-## The front page for all apps are shown below:
-
+### The front page for all apps are shown below:
 
 ![image](https://user-images.githubusercontent.com/114832186/228928960-412bf25f-b5a8-4831-b7e7-852efe48658d.png)
+
+### Basic features of the app:
+### Adding a message post to the list of posts:
+
+### There are two message posts in this image:
+![image](https://user-images.githubusercontent.com/114832186/228931439-f36a4dc6-abcd-4472-b3a4-610974bf3e64.png)
+
+### Adding another message post to the list (there are now 3 posts):
+
+![image](https://user-images.githubusercontent.com/114832186/228932939-b02df107-11f1-4e25-b98d-a2290f4f4f2c.png)
+
+
+
+
+
+
 
 
