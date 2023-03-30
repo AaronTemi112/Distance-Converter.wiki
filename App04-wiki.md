@@ -20,8 +20,10 @@
 
 ![image](https://user-images.githubusercontent.com/114832186/228933598-a7517bd1-79c7-4092-9b80-3d4c41a2bbee.png)
 
+## Displaying all posts with likes:
 
- 
+![image](https://user-images.githubusercontent.com/114832186/228934535-0a867684-04f3-4a37-b6ad-03ae790bd218.png)
+
 
 
 
