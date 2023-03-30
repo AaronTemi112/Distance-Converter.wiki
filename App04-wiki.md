@@ -1,4 +1,10 @@
 ## App04 Wiki page:
 
-![image](https://user-images.githubusercontent.com/114832186/228928517-bf805db3-0f3a-48b1-8a89-e9afa241a0dd.png)
+### This is the wiki for the social network application.
+
+## The front page for all apps are shown below:
+
+
+![image](https://user-images.githubusercontent.com/114832186/228928960-412bf25f-b5a8-4831-b7e7-852efe48658d.png)
+
 
