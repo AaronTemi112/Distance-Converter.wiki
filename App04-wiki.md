@@ -50,7 +50,7 @@
 ### Another improvement could be made to the layout of the app. I could have added more to the design of the app, and added a section for comments and captions below each post.
 ### I could have also improved the way the likes are added to the posts, this is because there were initially some issues with getting the like counter to work properly, and a different method had to be used.
 ### I could have changed the wording of the options so that it was suited for that situation. For example, when a comment has one like, the text will say "1 person liked this" instead of "1 people like this".
-### I could have 
+### I could have ordered the list of posts in a concise manner so that the list wouldn't take up a lot of space on the screen.  
 
 
 
