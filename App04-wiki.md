@@ -44,7 +44,10 @@
 
 
 
+## Improvements and limitations:
 
+### One improvement that could be made would be to the amount of options available. I could have made options for liking a comment that was made below the original post.
+### Another improvement could be made to the 
 
 
 
