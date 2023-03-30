@@ -16,6 +16,12 @@
 
 ![image](https://user-images.githubusercontent.com/114832186/228932939-b02df107-11f1-4e25-b98d-a2290f4f4f2c.png)
 
+## Adding photos to the list of posts:
+
+![image](https://user-images.githubusercontent.com/114832186/228933598-a7517bd1-79c7-4092-9b80-3d4c41a2bbee.png)
+
+
+ 
 
 
 
