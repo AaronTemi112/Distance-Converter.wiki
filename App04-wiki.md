@@ -24,6 +24,19 @@
 
 ![image](https://user-images.githubusercontent.com/114832186/228934535-0a867684-04f3-4a37-b6ad-03ae790bd218.png)
 
+## Inheritance:
+
+## Removing a post:
+
+![image](https://user-images.githubusercontent.com/114832186/228937396-29776a4f-4991-4e2e-909e-4203934675c0.png)
+
+## Adding comments/messages to a post:
+
+![image](https://user-images.githubusercontent.com/114832186/228938157-786049fc-00ba-43d9-a366-6027a08b7492.png)
+
+
+
+
 
 
 
