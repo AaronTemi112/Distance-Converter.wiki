@@ -25,6 +25,8 @@
 ![image](https://user-images.githubusercontent.com/114832186/228934535-0a867684-04f3-4a37-b6ad-03ae790bd218.png)
 
 ## Inheritance:
+### Each post has the likes, comments, author name, ID, and caption stored as data:
+
 
 ## Removing a post:
 
@@ -33,6 +35,11 @@
 ## Adding comments/messages to a post:
 
 ![image](https://user-images.githubusercontent.com/114832186/228938157-786049fc-00ba-43d9-a366-6027a08b7492.png)
+
+## Liking and unliking a post:
+### (liking)
+![image](https://user-images.githubusercontent.com/114832186/228938788-4ca16984-5c97-40e3-a088-7dc1d8ee42fc.png)
+### (unliking the post):
 
 
 
