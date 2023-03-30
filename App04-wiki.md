@@ -27,6 +27,8 @@
 ## Inheritance:
 ### Each post has the likes, comments, author name, ID, and caption stored as data:
 
+![image](https://user-images.githubusercontent.com/114832186/228941802-039e20e6-9cb2-44a3-bcf7-dfa291f1f0d9.png)
+
 
 ## Removing a post:
 
