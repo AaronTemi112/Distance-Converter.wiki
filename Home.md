@@ -1,4 +1,4 @@
-# App01 wiki!
+# App01 wiki
 
 ## Course: Bsc Software Engineering
 
